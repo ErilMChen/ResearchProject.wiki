@@ -3,10 +3,12 @@ Welcome to the No Fuss Bus wiki!
 
 Roadmap
 1. Project Overview
-2. Features
-3. Index Page Development
-4. Account Development
-5. Data Analytics
+2. Data Analytics
+3. Databases and Models
+4. Django
+5. JavaScript and jQuery
+6. User Interface
+7. Users and Accounts
 
 
 
