@@ -7,3 +7,4 @@ Roadmap
 3. [Database and Models](https://github.com/ErilMChen/ResearchProject/wiki/Database-and-Models)
 4. [Django](https://github.com/ErilMChen/ResearchProject/wiki/Django)
 5. [Users and Accounts](https://github.com/ErilMChen/ResearchProject/wiki/User-and-Accounts)
+6. [User Interface](https://github.com/ErilMChen/ResearchProject/wiki/User-Interface)
