@@ -1,0 +1,1 @@
+Using a year's worth of historical Automatic Vehicle Location data provided by Dublin Bus, random forest regressor and multi-layer perceptron regressor models were trained to return full route journey-time estimates. Jupyter Notebooks describing our approach and the training and tuning of these models can be found in the data_analytics folder on branch data_analytics_notebooks.
